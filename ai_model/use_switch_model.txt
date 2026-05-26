@@ -1,0 +1,18 @@
+# Voir tous les modèles et lequel est actif
+docker exec -it agb_backend python /app/ai_model/switch_model.py status
+
+# Charger V1
+docker exec -it agb_backend python /app/ai_model/switch_model.py v1
+docker-compose restart backend
+
+# Charger V2
+docker exec -it agb_backend python /app/ai_model/switch_model.py v2
+docker-compose restart backend
+
+# Charger V3 (le meilleur)
+docker exec -it agb_backend python /app/ai_model/switch_model.py v3
+docker-compose restart backend
+
+# Charger V4
+docker exec -it agb_backend python /app/ai_model/switch_model.py v4
+docker-compose restart backend

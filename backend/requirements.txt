@@ -1,0 +1,42 @@
+# Django Core
+Django==4.2.16
+djangorestframework==3.15.2
+django-cors-headers==4.4.0
+daphne==4.1.2
+channels==4.1.0
+channels-redis==4.2.0
+
+# Auth & Sécurité
+djangorestframework-simplejwt==5.3.1
+pycryptodome==3.20.0
+
+# Base de données
+psycopg2-binary==2.9.9
+django-environ==0.11.2
+
+# Tâches asynchrones
+celery==5.3.6
+redis==5.0.7
+django-celery-results==2.5.1
+django-celery-beat==2.6.0
+
+# IA / Vision
+tensorflow-cpu==2.15.0
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+Pillow==10.3.0
+scikit-learn==1.4.2
+
+# Export PDF
+reportlab==4.2.0
+
+# API Docs
+drf-spectacular==0.27.2
+
+# Utils
+python-dotenv==1.0.1
+whitenoise==6.7.0
+django-storages==1.14.3
+
+# Logs
+structlog==24.1.0

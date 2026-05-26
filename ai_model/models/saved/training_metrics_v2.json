@@ -1,0 +1,23 @@
+{
+  "version": "v2",
+  "test_age_accuracy": 0.5737981200218201,
+  "test_gender_accuracy": 0.8996345400810242,
+  "img_size": 96,
+  "improvements": [
+    "focal_loss",
+    "mixup",
+    "color_jitter_hsv",
+    "class_weights",
+    "alpha_1.0",
+    "96x96"
+  ],
+  "age_groups": [
+    "0-10",
+    "11-20",
+    "21-30",
+    "31-40",
+    "41-50",
+    "51-60",
+    "61+"
+  ]
+}

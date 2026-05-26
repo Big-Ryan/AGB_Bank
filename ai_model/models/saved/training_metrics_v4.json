@@ -1,0 +1,12 @@
+{
+  "version": "v4_final",
+  "datasets": [
+    "UTKFace",
+    "FairFace"
+  ],
+  "total_samples": 121406,
+  "test_age_accuracy": 0.38678014278411865,
+  "test_gender_accuracy": 0.7802869081497192,
+  "img_size": 96,
+  "batch_size": 32
+}
